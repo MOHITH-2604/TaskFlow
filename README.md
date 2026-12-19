@@ -15,6 +15,9 @@ TaskFlow is a web-based task management application developed using the MERN sta
 - Dashboard displaying total, pending, in-progress, and completed task counts.
 - MongoDB database integration for persistent storage.
 
+## Application Preview
+
+![TaskFlow Dashboard](screenshots/dashboard.png)
 ## Technology Stack
 
 ### Frontend
